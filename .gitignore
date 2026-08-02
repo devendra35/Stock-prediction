@@ -8,13 +8,15 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
+# Data files
 data/
+*.csv
 
-# Models
+# Model files
 models/
+*.pkl
 
-# Environment
+# Environment variables
 .env
 
 # VS Code
